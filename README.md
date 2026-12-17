@@ -112,8 +112,8 @@ MERN_project/
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone <YOUR_GITHUB_REPO_URL>
-cd MERN_project
+git clone https://github.com/jayanth882/MERN_ApplyTrack.git
+cd MERN_ApplyTrack
 npm run install:all
 ```
 
